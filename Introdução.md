@@ -23,3 +23,12 @@ Dados produzidos de acordo com os 5 Vs:
 * Computação Distribuída -> Divide o processamento em vários computadores(nós).
   * Master -> Coordena, distribui, agenda
   * Slave -> Armazena, Processa
+
+**Data WareHouse x Data Lake**
+* Data Lake -> Suporta todo tipo de informação. Geralmente é construído em um sistema de arquivos distribuído (HDFS/Hadoop).
+* Data WareHouse -> Armazenar dados para fins analíticos para tomada de decisão. Suporta dados estruturais no modelo dimensional.
+
+**Batch x Streaming x Interativo**
+* Batch -> Dados são coletados e processados. 
+* Streaming -> Dados processados em tempo real, a medida que são produzidos. 
+* Interativo -> Interface onde o processamento é requirido e o resultado é analisado.
