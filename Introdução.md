@@ -31,4 +31,9 @@ Dados produzidos de acordo com os 5 Vs:
 **Batch x Streaming x Interativo**
 * Batch -> Dados são coletados e processados. 
 * Streaming -> Dados processados em tempo real, a medida que são produzidos. 
+     1. Evento : Dados ->
+     2. Producer: Gerador -> Geração dos dados. Formulário de input
+     3. Subscriber: Consome -> Um cientista de Dados, por exemplo.
+  * Native -> Dados processados assim que chegam, sem esperar os demais dados.
+  * Micro-Baching -> Dados são agrupados e processados em grupo(delay)
 * Interativo -> Interface onde o processamento é requirido e o resultado é analisado.
