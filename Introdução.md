@@ -37,3 +37,9 @@ Dados produzidos de acordo com os 5 Vs:
   * Native -> Dados processados assim que chegam, sem esperar os demais dados.
   * Micro-Baching -> Dados são agrupados e processados em grupo(delay)
 * Interativo -> Interface onde o processamento é requirido e o resultado é analisado.
+
+**Teorema de CAP**
+*Em um sistema de dados distribúido só pode garantir 2/3 propriedades.
+1. Consistência -> Todos os nós na rede retornam a mesma versão dos dados.
+2. Disponibilidade -> Todos os nós respondemm a leituras e escritas em um tempo razoável.
+3. Partição tolerante a falhas -> Sistema continua a funcionar mesmo sem as informações (perdeu os dados).
